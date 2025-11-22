@@ -1,6 +1,6 @@
 # Diabetes Prediction App
 
-A machine learning web application that predicts diabetes risk.
+A machine learning web application that predicts diabetes risk using SVM classification.
 
 ## How to Run
 
@@ -9,4 +9,4 @@ A machine learning web application that predicts diabetes risk.
 
 ## Model
 
-Built using [mention your algorithm, e.g., Random Forest, Logistic Regression]
+Built using dataset from Kaggle and SVM.
